@@ -1,0 +1,8 @@
+Django>=5.2,<6.0
+psycopg2-binary==2.9.13
+python-dotenv
+dotenv
+argon2-cffi
+djangorestframework
+drf_spectacular
+PYjwt
