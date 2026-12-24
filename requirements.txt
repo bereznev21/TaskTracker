@@ -6,3 +6,5 @@ argon2-cffi
 djangorestframework
 drf_spectacular
 PYjwt
+pytest
+pytest-django
